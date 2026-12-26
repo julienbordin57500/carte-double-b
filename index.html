@@ -242,7 +242,7 @@ body{margin:0;min-height:100vh;color:var(--fg);font-family:var(--body);font-size
     </details>
     <div class="live"><i></i>Carte à jour en direct</div>
   </div>
-  <div class="foot">Le Double B · 59 avenue Foch, 57730 Folschviller</div>
+  <div class="foot">Le Double B · 59 avenue Foch, 57730 Folschviller<br><a href="donnees.html" style="display:inline-block;padding:12px;color:inherit">Tes données</a></div>
 </div>
 <script>
 const API="https://kokjumjhpasxxxrpspng.supabase.co/rest/v1/rpc/fid_carte";
@@ -327,7 +327,7 @@ function draw(c){
   // Messages
   const m=$("#msg");m.className="msg"+(s>=10?" win":"");
   // Petit mot personnalisé selon où en est le client
-  const p=c.prenom,absent=c.derniere&&(Date.now()-new Date(c.derniere))/864e5>30;
+  const p=c.prenom.replace(/[<>&"]/g,""),absent=c.derniere&&(Date.now()-new Date(c.derniere))/864e5>30;
   m.innerHTML=premiere&&bienvenue&&s<10?`<b>Bienvenue ${p} !</b><span>On t'offre 2 tampons pour ta nouvelle carte. Encore ${10-s} burger${10-s>1?"s":""} et le suivant est pour nous.</span>`
     :s>=10?`<b>Bravo ${p} !</b><span>Ton burger est offert : donne ton numéro à ta prochaine commande, il est pour nous.</span>`
     :s===9?`<b>Plus qu'un burger, ${p}, on t'attend !</b><span>Le prochain tampon te fait gagner ton burger offert.</span>`

@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<title>Tes données · Carte fidélité Double B</title>
+<meta name="description" content="Ce que le Restaurant Double B garde pour ta carte fidélité, pourquoi, combien de temps, et comment tout faire effacer.">
+<meta name="theme-color" content="#0c0a07">
+<link rel="icon" href="icon-192.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Figtree:wght@400;600;700&display=swap">
+<style>
+/* Page publique : information des clients sur leurs données (RGPD). Mêmes couleurs que la carte. */
+:root{--bg:#0c0a07;--surface:#16120c;--line:rgba(242,179,58,.16);--line2:rgba(242,179,58,.32);--fg:#f6ecd6;--muted:#b9a98a;--gold:#f2b33a;--gold2:#ffd36b;
+  --display:"Bricolage Grotesque","Avenir Next",system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.5 "Figtree","Segoe UI",system-ui,sans-serif;-webkit-text-size-adjust:100%;
+  padding:max(24px,env(safe-area-inset-top,0px)) 16px max(32px,env(safe-area-inset-bottom,0px))}
+main{max-width:430px;margin:0 auto}
+h1{font-family:var(--display);font-size:32px;line-height:1.1;margin:20px 0 8px}
+.intro{color:var(--muted);margin:0 0 20px}
+section{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:12px}
+h2{font-family:var(--display);font-size:19px;line-height:1.2;margin:0 0 8px;color:var(--gold2)}
+p{margin:0 0 8px}p:last-child,ul:last-child{margin-bottom:0}
+ul{margin:0 0 8px;padding-left:20px}li{margin-bottom:4px}
+a{color:var(--gold2)}
+.retour{display:inline-flex;align-items:center;min-height:44px;font-weight:700;text-decoration:none}
+.btn{display:flex;align-items:center;justify-content:center;min-height:52px;margin-top:8px;border-radius:16px;font-weight:700;text-decoration:none;background:var(--gold);color:#241700}
+.btn+.btn{background:none;color:var(--gold2);border:1px solid var(--line2)}
+.fin{color:var(--muted);font-size:13.5px;text-align:center;margin-top:20px}
+</style>
+</head>
+<body>
+<main>
+  <a class="retour" href="./">← Ma carte</a>
+  <h1>Tes données</h1>
+  <p class="intro">Ce qu'on garde pour ta carte fidélité, et comment tout faire effacer.</p>
+
+  <section><h2>Ce qu'on garde</h2>
+    <ul><li>Ton prénom, et l'initiale de ton nom si tu l'as donnée</li><li>Ton numéro de téléphone</li><li>Le jour et le mois de ton anniversaire, si tu les as donnés (jamais l'année)</li><li>Tes tampons et tes cadeaux</li></ul>
+  </section>
+
+  <section><h2>À quoi ça sert</h2>
+    <p>À tenir ta carte : retrouver ton compte, ajouter tes tampons, te donner tes cadeaux. On le fait avec l'accord que tu as donné en créant ta carte.</p>
+    <p>Un SMS pour ton anniversaire ? Seulement si tu as dit oui, et tu peux changer d'avis quand tu veux.</p>
+    <p>Tes données ne sont ni vendues, ni prêtées, ni utilisées pour de la publicité.</p>
+  </section>
+
+  <section><h2>Combien de temps</h2>
+    <p>Tant que tu utilises ta carte, puis 3 ans au plus après ton dernier passage. Si tu demandes à tout effacer, on supprime ta fiche sans attendre. D'anciennes copies de sauvegarde peuvent encore la contenir : elles ne servent qu'en cas de panne, et on n'y reprendra pas ta fiche.</p>
+  </section>
+
+  <section><h2>Qui peut les voir</h2>
+    <p>L'équipe du restaurant, avec un code d'accès. Et nos outils techniques, qui travaillent pour nous : Supabase (la base de données, hébergée à Paris), Brevo (envois), Apple et Microsoft (copies de sauvegarde).</p>
+    <p>La page de ta carte est hébergée par GitHub et utilise des polices de Google : comme tout site, ils voient l'adresse internet de ton téléphone, mais pas tes tampons ni ton numéro. Certains de ces outils sont des sociétés américaines. Pas de cookie publicitaire : ta carte est seulement retenue sur ton téléphone.</p>
+  </section>
+
+  <section><h2>Tes droits</h2>
+    <p>Tu peux voir tes données, les corriger, les récupérer, retirer ton accord ou tout faire effacer. Demande-le au restaurant, ou :</p>
+    <a class="btn" href="mailto:doubleb57500@outlook.fr?subject=Mes%20donn%C3%A9es%20%C2%B7%20carte%20fid%C3%A9lit%C3%A9">Nous écrire</a>
+    <a class="btn" href="tel:+33613100503">Appeler le 06 13 10 05 03</a>
+    <p style="margin-top:12px">Si notre réponse ne te convient pas, tu peux t'adresser à la <a href="https://www.cnil.fr/fr/plaintes" rel="noopener">CNIL</a>.</p>
+  </section>
+
+  <p class="fin">Responsable : SAS Double B, SIREN 915 267 595<br>Restaurant Double B · 59 avenue Foch, 57730 Folschviller<br>Mis à jour le 26 décembre 2026</p>
+</main>
+</body>
+</html>

@@ -18,3 +18,5 @@ Page publique que reçoit le client : **https://carte.doubleb-folschviller.fr/#<
 - Plus de MAJUSCULES espacées ; `font-weight` 800 → 700.
 - Émojis → icônes au trait dorées dans `IC` (medal, cake, info, pin, drink, fries, cakeslice). `CAD[k][0]` et `PAL[..][1]` contiennent maintenant un SVG.
 - Gardés : pièces qui tombent (slam, onde, étincelles), métaux par niveau, confettis, ticket avec l'heure.
+
+- `donnees.html` (26/12/2026) : page « Tes données » (RGPD), liée en bas de la carte. À tenir à jour si un outil, une durée ou une donnée change (registre RGPD dans iCloud `01 - Administratif & Compta`).
